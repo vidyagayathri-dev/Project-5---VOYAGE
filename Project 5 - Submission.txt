@@ -1,0 +1,8 @@
+Project Name: VOYAGE – Titanic Survival Predictor
+Project Type: Machine Learning Interactive Web Application
+Algorithm: Decision Tree Classifier
+Frontend: HTML, CSS, JavaScript
+Machine Learning: Python, Scikit-learn
+Deployment: Netlify
+GitHub Repository: https://github.com/vidyagayathri-dev/Project-5---VOYAGE.git
+Live Demo: inspiring-mermaid-cef329.netlify.app

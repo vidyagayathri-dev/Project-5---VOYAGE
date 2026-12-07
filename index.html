@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Voyage | Titanic Survival Predictor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="#"><span class="mark">V</span><span>VOYAGE<small>MACHINE LEARNING
+                    LAB</small></span></a><span class="online">● MODEL ONLINE</span></header>
+    <main class="layout">
+        <section class="intro">
+            <div class="eyebrow">INTERACTIVE ML EXPERIENCE</div>
+            <h1>Explore the<br><em>survival</em> prediction.</h1>
+            <p>Adjust the passenger details and discover what a Decision Tree model predicts. A historical dataset,
+                transformed into an interactive machine learning experience.</p>
+            <div class="stats">
+                <div><b>79.72%</b><small>PROJECT 04 TEST ACCURACY</small></div>
+                <div><b>04</b><small>MODEL FEATURES</small></div>
+                <div><b>01</b><small>DECISION TREE</small></div>
+            </div>
+            <div class="disclaimer"><b>✦ About this model</b><br>Trained on the Titanic dataset using passenger class,
+                sex, age and fare. This is an educational demonstration, not a real-world prediction or advice.</div>
+        </section>
+        <section class="card">
+            <div class="card-head">
+                <div><small>PASSENGER PROFILE</small>
+                    <h2>Build a passenger</h2>
+                </div><span>01 / 02</span>
+            </div>
+            <form id="form">
+                <div class="field"><label>Ticket class</label>
+                    <div class="classes">
+                        <label><input type="radio" name="pclass" value="1"><span><b>01</b> First</span></label>
+                        <label><input type="radio" name="pclass" value="2"><span><b>02</b> Second</span></label>
+                        <label><input type="radio" name="pclass" value="3" checked><span><b>03</b> Third</span></label>
+                    </div>
+                </div>
+                <div class="field"><label>Sex</label>
+                    <div class="seg"><label><input type="radio" name="sex" value="1"
+                                checked><span>Female</span></label><label><input type="radio" name="sex"
+                                value="0"><span>Male</span></label></div>
+                </div>
+                <div class="field">
+                    <div class="range-head"><label for="age">Age</label><output id="ageout">30 years</output></div>
+                    <input id="age" type="range" min="0" max="80" value="30">
+                    <div class="scale"><span>0 years</span><span>80 years</span></div>
+                </div>
+                <div class="field">
+                    <div class="range-head"><label for="fare">Fare paid</label><output id="fareout">£32.00</output>
+                    </div><input id="fare" type="range" min="0" max="600" value="32">
+                    <div class="scale"><span>£0</span><span>£600</span></div>
+                </div>
+                <button class="predict" id="predict" type="submit">Generate prediction <b>↗</b></button>
+                <p class="privacy">Your inputs are used only to generate this demo prediction.</p>
+            </form>
+        </section>
+        <section class="card result" aria-live="polite">
+            <div class="card-head"><small>MODEL OUTPUT</small><span>02 / 02</span></div>
+            <div id="empty" class="empty">
+                <div class="star">✦</div>
+                <h2>Your result<br>will appear here.</h2>
+                <p>Complete the passenger profile and generate a prediction to view the model output.</p>
+            </div>
+            <div id="output" class="output hidden">
+                <div id="symbol" class="symbol">✓</div><small>PREDICTION RESULT</small>
+                <h2 id="label"></h2>
+                <div class="prob-head"><span>Estimated survival probability</span><b id="pct"></b></div>
+                <div class="track"><i id="bar"></i></div>
+                <p id="desc"></p><button type="button" class="reset" id="reset">↺ Try another profile</button>
+            </div>
+            <div id="error" class="error hidden"></div>
+        </section>
+    </main>
+    <footer><span>VOYAGE / TITANIC SURVIVAL PREDICTOR</span><span>PYTHON · SCIKIT-LEARN · FLASK</span></footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
